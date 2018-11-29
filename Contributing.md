@@ -22,5 +22,5 @@ cout << x << endl;
 ## Cleaning folders
 
 ``` bash
-cd code && ./clean.sh [cmake|measures]
+cd code && ./clean.sh [cmake|rmout|rmlsb|mvlsb]
 ```
