@@ -3,13 +3,13 @@
 * Clone the repository 
 
 **EULER**
-```
+``` bash
 cd  ~
 git clone https://github.com/intv0id/PMST
 ```
 
 **DCO**
-```
+``` bash
 cd  /mnt/team10
 git clone https://github.com/intv0id/PMST
 ```
