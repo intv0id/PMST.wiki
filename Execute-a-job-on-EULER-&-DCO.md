@@ -1,4 +1,19 @@
-## 1. Make sure [all libraries dependencies are satisfied](Installing-libraries-locally)
+## 1. Setup (do it once)
+* Make sure [all libraries dependencies are satisfied](Installing-libraries-locally)
+* Clone the repository 
+
+**EULER**
+```
+cd  ~
+git clone https://github.com/intv0id/PMST
+```
+
+**DCO**
+```
+cd  /mnt/team10
+git clone https://github.com/intv0id/PMST
+```
+
 ## 2. Compile
 
 ### EULER
