@@ -1,28 +1,53 @@
 ## 1. Make sure [all libraries dependencies are satisfied](Installing-libraries-locally)
-## 2. Import modules (EULER only)
+## 2. Compile
 
-``` bash
-module load new gcc/5.2.0 open_mpi/1.6.5 cmake/3.11.4 boost/1.62.0 
-```
-
-## 3. Instructions 
-
-  * EULER
+### EULER
 
 ``` bash
 cd ~/PMST/code
+cluster/eulercompile.sh
+```
 
-# Compile executable & submit job
-cmake . && make
+### DCO
+
+First launch a bash environment
+``` bash
+bash
+```
+
+Then
+``` bash
+cd /mnt/team10/PMST/code
+cmake . && make && ./clean.sh cmake
+```
+
+## 3. Execute
+
+### EULER
+
+``` bash
+cd /mnt/team10/PMST/code
 bsub < clusters/euler_submit.sh
 ```
 
-  * DCO
+You'll receive a mail when the job is finished
+
+### DCO
+
+
+``` bash
+cd /mnt/team10/PMST/code
+sbatch clusters/dco_submit.sh
+```
+
+## 4. Clean and get results
+
+### EULER
 
 ``` bash
 cd ~/PMST/code
-
-# Compile executable & submit job
-cmake . && make
-sbatch clusters/dco_submit.sh
+./clean.sh mvlsb rmout
 ```
+### DCO
+
+> TODO
