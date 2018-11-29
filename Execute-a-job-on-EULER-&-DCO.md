@@ -48,6 +48,9 @@ sbatch clusters/dco_submit.sh
 cd ~/PMST/code
 ./clean.sh mvlsb rmout
 ```
+
+Then git commit and push. Interpret on you computer.
+
 ### DCO
 
 > TODO
