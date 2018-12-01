@@ -6,7 +6,7 @@
 
 ``` bash
 cd code   
-cmake -DBUILD\_TDEBUG=ON/OFF  
+cmake -DBUILD\_TDEBUG=ON/OFF .
 make  
 ./bin/exec  
 ```
