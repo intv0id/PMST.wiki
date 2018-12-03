@@ -7,7 +7,7 @@ Before doing anything on EULER:
 module load new gcc/5.2.0 open_mpi/1.6.5
 ```
 
-After any `~/.bashrc`  changes:
+After any `~/.bashrc`  change:
 
 ``` bash
 source ~/.bashrc
