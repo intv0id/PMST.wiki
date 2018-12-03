@@ -48,7 +48,7 @@ echo "export PATH=`readlink -f ~/cmake/bin`:\$PATH" >> ~/.bashrc
 ## Install `Parallel STL` (**all**)
 
 ``` bash
-cd ~ # Can be /opt
+cd ~ # Can be /opt for personnal computer, /mnt/team10 for DCO
 git clone https://github.com/intel/parallelstl
 echo "export PSTL_PATH=\"`pwd`/parallelstl\"" >> ~/.bashrc
 ```
