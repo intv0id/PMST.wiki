@@ -25,17 +25,6 @@ cd .. && rm -r liblsb-0.2.2
 echo "export LIBLSB_PATH=`readlink -f ~/liblsb`" >> ~/.bashrc
 ```
 
-## Install `tbb` (**EULER & DCO**)
-
-``` bash
-cd /tmp
-wget https://github.com/01org/tbb/releases/download/2019_U1/tbb2019_20181003oss_lin.tgz
-tar xvf tbb2019_20181003oss_lin.tgz 
-mkdir ~/tbb2019 && mv tbb2019_20181003oss/* ~/tbb2019/
-echo "export TBB_PATH=`readlink -f ~/tbb2019`" >> ~/.bashrc
-echo "export TBB_DIR=`readlink -f ~/tbb2019`" >> ~/.bashrc
-```
-
 ## Install `boost` (**DCO**)
 
 ``` bash
@@ -62,4 +51,18 @@ echo "export PATH=`readlink -f ~/cmake/bin`:\$PATH" >> ~/.bashrc
 cd ~ # Can be /opt
 git clone https://github.com/intel/parallelstl
 echo "export PSTL_PATH=\"`pwd`/parallelstl\"" >> ~/.bashrc
+```
+
+## Install `tbb` (**all**)
+
+``` bash
+FOLDER="~" #/opt for your computer, /mnt/team10 for DCO
+TBB_FOLDER="`readlink -f $FOLDER`/tbb2019"
+
+cd /tmp
+wget https://github.com/01org/tbb/releases/download/2019_U1/tbb2019_20181003oss_lin.tgz
+tar xvf tbb2019_20181003oss_lin.tgz 
+mkdir "$TBB_FOLDER" && mv tbb2019_20181003oss/* "${TBB_FOLDER}/"
+echo "export TBB_PATH=${TBB_FOLDER}" >> ~/.bashrc
+echo "export TBB_DIR=${TBB_FOLDER}" >> ~/.bashrc
 ```
