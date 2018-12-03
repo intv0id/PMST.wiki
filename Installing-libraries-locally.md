@@ -61,5 +61,5 @@ echo "export PATH=`readlink -f ~/cmake/bin`:\$PATH" >> ~/.bashrc
 ``` bash
 cd ~
 git clone https://github.com/intel/parallelstl
-export PSTL_PATH="`pwd`/parallelstl"
+echo "export PSTL_PATH=\"`pwd`/parallelstl\"" >> ~/.bashrc
 ```
