@@ -55,3 +55,11 @@ tar xvf cmake-3.13.0-rc3.tar.gz && cd cmake-3.13.0-rc3/
 ./bootstrap --prefix=`readlink -f ~/cmake` && make && make install
 echo "export PATH=`readlink -f ~/cmake/bin`:\$PATH" >> ~/.bashrc
 ```
+
+## Install `Parallel STL` (**all**)
+
+``` bash
+cd ~
+git clone https://github.com/intel/parallelstl
+export PSTL_PATH="`pwd`/parallelstl"
+```
