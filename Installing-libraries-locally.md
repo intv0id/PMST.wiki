@@ -56,8 +56,8 @@ echo "export PSTL_PATH=\"`pwd`/parallelstl\"" >> ~/.bashrc
 ## Install `tbb` (**all**)
 
 ``` bash
-FOLDER="~" #/opt for your computer, /mnt/team10 for DCO
-TBB_FOLDER="`readlink -f $FOLDER`/tbb2019"
+cd ~ #/opt for your computer, /mnt/team10 for DCO
+TBB_FOLDER="`readlink -f .`/tbb2019"
 
 cd /tmp
 wget https://github.com/01org/tbb/releases/download/2019_U1/tbb2019_20181003oss_lin.tgz
