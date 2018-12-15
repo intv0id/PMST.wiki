@@ -30,6 +30,7 @@
 --Erdos-Renyi-graph 100000
 ```
 1.1 Slow algorithms
+
 1.2 Fast algorithms
 
 3 runs ; 10 times ; 2 clusters
@@ -42,6 +43,7 @@
 ```
 
 2.1 Slow algorithms
+
 2.2 Fast algorithms
 
 5 runs ; 1 time ; 2 clusters
@@ -54,6 +56,7 @@
 ```
 
 2.1 Slow algorithms
+
 2.2 Fast algorithms
 
 3 runs ; 10 times ; 2 clusters
