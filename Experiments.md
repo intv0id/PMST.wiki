@@ -77,7 +77,7 @@
 
 
 
-## Cluster allocation
+## Clusters allocation
 
 ### Clément
 
