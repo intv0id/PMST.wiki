@@ -1,4 +1,4 @@
-## Normal experiments
+# Normal experiments
 
 ### Threads
 From 1 to 32
@@ -19,7 +19,7 @@ From 1 to 32
 * ParallelSollinFAL
 * FilterSollin
 
-## Baselines
+# Baselines
 
 ### Threads
 From 1 to 18
