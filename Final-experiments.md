@@ -35,3 +35,9 @@ From 1 to 18
 * BoostMergeLocal
 * BoostBoruvkaMixedMerge
 * BoostBoruvkaThenMerge
+
+# Images
+
+For each configuration {Normal experiment | Baseline} x {Graphe}, plot:
+* Speedup of all algorithms
+* Absolute runtime of all algorithms (maybe log/log)
